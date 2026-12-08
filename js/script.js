@@ -28,12 +28,6 @@ else {
 
 })
 
-// else if(age.value <= 100){
-//     resultOne.innerText="Now the time has come for you to die...!"
-// }
-// if(age.value < 18){
-//     alert("You are not eligible to vote")
-// }
 
 darkBtn.addEventListener("click", () => {
     document.body.style.background = "black"
