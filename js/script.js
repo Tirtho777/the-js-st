@@ -57,8 +57,3 @@ namtaBtn.addEventListener("click", () => {
 
 
 })
-
-
-
-
-// let team = ["Tirtho", "Riya"]
