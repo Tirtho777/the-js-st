@@ -3,7 +3,10 @@
     padding: 15px 30px;
     background: black;
     color: white;
-    border-radius: 10px;
+    border-radius: 10px; 
+}
+#darkBtn:hover{
+    background: brown;
 }
 
 #lightBtn{
@@ -12,11 +15,18 @@
     color: white;
     border-radius: 10px;
 }
+#lightBtn:hover{
+    background: hotpink;
+}
 #hide{
     padding: 15px 30px;
     background: black;
     color: white;
     border-radius: 10px;
+}
+#hide:hover{
+    background: yellow;
+    color: black;
 }
 input{
     padding: 10px 15px;
@@ -29,9 +39,17 @@ input{
     color: white;
     border-radius: 10px;
 }
+#namtaBtn:hover{
+    background: khaki;
+    color: black;
+}
 #ageBtn{
     padding: 10px 15px;
     background: black;
     color: white;
     border-radius: 10px;
+}
+#ageBtn:hover{
+    background: khaki;
+    color: black;
 }
